@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/wix-config.json",
+  "appId": "29f5c053-b660-47a5-9712-a2afd132e15a",
+  "projectId": "faqwidgetsystem"
+}

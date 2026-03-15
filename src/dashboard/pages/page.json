@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/dashboard-page.json",
+  "id": "f9c98565-fd65-49ff-b848-759ac8b5374f",
+  "title": "faq-widget-system"
+}
