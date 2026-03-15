@@ -1,0 +1,27 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/custom-element.json",
+  "id": "6365861b-50a3-42b2-a592-cdd4a3e7fcd6",
+  "name": "custom-faq-system",
+  "width": {
+    "defaultWidth": 450,
+    "allowStretch": true
+  },
+  "height": {
+    "defaultHeight": 250
+  },
+  "installation": {
+    "autoAddToSite": true
+  },
+  "behaviors": {
+    "dashboard": {
+      "dashboardPageComponentId": "f9c98565-fd65-49ff-b848-759ac8b5374f"
+    }
+  },
+  "presets": [
+    {
+      "id": "44aa3283-2082-4dc3-b2fe-06eca4e6f2ef",
+      "thumbnailUrl": "../../../../assets/custom-faq-system/thumbnail.png"
+    }
+  ]
+}
+
